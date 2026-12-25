@@ -1,2 +1,2 @@
-204bdc8406fed8dd46481d6c0269aa9f62f4abe4b6ab187c587cb6adb5a60e09cd3b0004a3b089189ab2e40785be87f01bf6b23a39040ae976f0f553ac157901
-{"nummer":1798237843,"eintraege":[{"id":"ff274bf68627824d","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Warnung","von":"","bis":"2.0.0"},{"id":"5a2561f3d5657bb3","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Warnung","von":"2.0.0","bis":"2.0.0"}]}
+54887a4d47ed8a55383a6897c2463cf41b01c469d8565deffc29b921c18e4beebef517e6fdb80a933f1d06c5006a6fb59512db930467a1fb56138edb1eb67a0e
+{"nummer":1798237958,"eintraege":[{"id":"ff274bf68627824d","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Warnung","von":"","bis":"2.0.0"}]}
