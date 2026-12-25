@@ -1,2 +1,2 @@
-54887a4d47ed8a55383a6897c2463cf41b01c469d8565deffc29b921c18e4beebef517e6fdb80a933f1d06c5006a6fb59512db930467a1fb56138edb1eb67a0e
-{"nummer":1798237958,"eintraege":[{"id":"ff274bf68627824d","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Warnung","von":"","bis":"2.0.0"}]}
+2f7c01f5f8f0487b480f4075608ec3f76cacb4d0178e4350dcc9ae2cfd7c7edaa4a44d3103a0591bf1f7e37aa01923f4da3167688583454a923d77abb5973a04
+{"nummer":1798239366,"eintraege":[]}
