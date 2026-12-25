@@ -1,0 +1,2 @@
+9ae345ec19364e328e0ee00a609a2d1ea6233525818bf527e8b1231b2b4b6d7ab2c2f6fee0a07d05a1f6197208efe049b73e24f0adf2cf889493ee5f2cb00a08
+{"nummer":1798237253,"eintraege":[{"id":"5a2561f3d5657bb3","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Warnung","von":"2.0.0","bis":"2.0.0"}]}
