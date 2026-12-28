@@ -8,6 +8,22 @@
 > **Nicht für Ziviltechniker\*innen und echte Bauvorhaben geeignet!**
 > pySTATIK ist ein Lernprojekt und keine geprüfte Software. Keine unabhängige Fachperson hat die Berechnungen und Pläne kontrolliert. Bitte Ergebnisse immer selbst nachrechnen.
 
+![Halle im 3D-System mit Schnee- und Windlasten](bilder/3d-halle.png)
+
+## So sieht es aus
+
+**Balken:** Lasten und Lager mit der Maus ziehen und sofort sehen, was sich ändert.
+
+![Balken mit Lasten, Biegelinie und Querkraftverlauf](bilder/balken.png)
+
+**Pläne:** Zum Beispiel ein Bewehrungsplan für ein Einzelfundament, mit Biegeformen und Stahlliste.
+
+![Bewehrungsplan für ein Einzelfundament mit Stahlliste](bilder/plan.png)
+
+**PDF-Bericht:** Eingaben, System, Ergebnisse und Rechenweg in einem Dokument.
+
+<img src="bilder/pdf-bericht.png" alt="Erste Seite eines PDF-Berichts für eine Halle" width="600">
+
 ## Was kann das Programm?
 
 **Systeme in 2D**
@@ -97,6 +113,10 @@ Der Quellcode ist nicht öffentlich. Dieses Repo dient für Downloads und Fehler
 > **Not suitable for professional engineers or real construction projects!**
 > pySTATIK is a learning project, not verified software. No independent expert has checked its calculations and drawings. Please always verify the results yourself.
 
+![Hall in the 3D system with snow and wind loads](bilder/3d-halle.png)
+
+More [screenshots](#so-sieht-es-aus) are in the German section above. The program itself is also available in English.
+
 ### Features
 
 - **2D systems:** beams, trusses, frames, three-hinged arches and cables
@@ -105,7 +125,7 @@ Der Quellcode ist nicht öffentlich. Dieses Repo dient für Downloads und Fehler
 - **Design checks:** steel, concrete and timber, simplified and based on the Eurocodes; connections, buckling and load combinations
 - **Learning:** step-by-step solutions, 26 practice topics with random exercises, progress tracking, PDF worksheets and a glossary
 
-The interface is available in German and English. **Beta** means: these areas are new and may contain errors.
+**Beta** means: these areas are new and may contain errors.
 
 ### Installation
 
