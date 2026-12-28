@@ -1,2 +1,2 @@
-2f7c01f5f8f0487b480f4075608ec3f76cacb4d0178e4350dcc9ae2cfd7c7edaa4a44d3103a0591bf1f7e37aa01923f4da3167688583454a923d77abb5973a04
-{"nummer":1798239366,"eintraege":[]}
+02e1c1b66704b25569275c9e7d8ee84c68c1de0f4aae0a7348c2777b237b9c2cef2a16ddbf2be3d9cffe9e757984cd8374709a59dff3dd771272ee74e1cb0903
+{"nummer":1798418074,"eintraege":[{"id":"48c6d8739c98f536","art":"warnung","funktion":"","name":"Ganzes Programm","text":"Test - Testwarnung f\u00fcr v2.1.0","von":"","bis":"2.1.0"}]}
