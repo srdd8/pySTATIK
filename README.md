@@ -33,6 +33,7 @@
 - Rahmen / Halle
 - Dreigelenkbogen (Parabel)
 - Seiltragwerk (Parabelseil)
+- Wandlager, das nur waagrecht hält, für Fachwerk und Rahmen (auch im 3D-System)
 
 **3D-System (Beta)**
 
@@ -52,6 +53,8 @@
 - Stahl, Stahlbeton und Holz, vereinfacht nach den Eurocodes
 - Verbindungen: Schrauben, Schweißnähte, Kopfplattenstoß, Rahmenecke, Stützenfuß, Fundament
 - Knicken, Biegedrillknicken und Lastkombinationen nach EN 1990
+- Querkraft ohne Bügel, im 3D-System auch für Fundamente
+- Durchstanzen bei Decken und Einzelfundamenten, für Innen-, Rand- und Eckstützen
 
 **Lernen und Üben**
 
@@ -67,7 +70,7 @@ Die Oberfläche gibt es auf Deutsch und Englisch, hell oder dunkel. **Beta** hei
 **Voraussetzung:** Windows 10 (ab Version 1809) oder Windows 11, 64 Bit. Python wird nicht benötigt.
 
 1. [Neueste Version](https://github.com/srdd8/pySTATIK/releases/latest) öffnen.
-2. Die Datei mit der Endung `-Setup.exe` herunterladen und starten.
+2. Die Datei mit der Endung `-Setup.exe` herunterladen und starten. Das Setup gibt es auf Deutsch und Englisch, pySTATIK startet dann gleich in dieser Sprache.
 3. Falls Windows warnt: **Weitere Informationen → Trotzdem ausführen**. Die Warnung kommt, weil das Programm nicht signiert ist.
 
 Lieber ohne Installation? ZIP herunterladen, zuerst ganz entpacken und dann `pySTATIK.exe` starten.
@@ -79,6 +82,8 @@ Lade pySTATIK nur von dieser Seite herunter.
 ## Demo und Schlüssel
 
 Ohne Schlüssel läuft pySTATIK 7 Tage als Demo. Einige Funktionen sind dabei gesperrt, zum Beispiel DXF, und PDF-Berichte tragen ein Wasserzeichen. Danach brauchst du einen Schlüssel. Du kannst ihn direkt im Programm anfragen oder an pystatik.info@gmail.com schreiben.
+
+Ein Schlüssel kann auch für einen bestimmten PC oder für die Domäne einer Schule oder Firma gelten.
 
 ## Internet und Datenschutz
 
@@ -119,10 +124,10 @@ More [screenshots](#so-sieht-es-aus) are in the German section above. The progra
 
 ### Features
 
-- **2D systems:** beams, trusses, frames, three-hinged arches and cables
+- **2D systems:** beams, trusses, frames, three-hinged arches and cables; wall supports that hold horizontally only
 - **3D system (beta):** model frames, trusses, slabs and walls with the mouse, including storeys, reinforced concrete and foundations
 - **Drawings (beta):** formwork and reinforcement drawings, structural drawings up to A0, DXF import and export (key required)
-- **Design checks:** steel, concrete and timber, simplified and based on the Eurocodes; connections, buckling and load combinations
+- **Design checks:** steel, concrete and timber, simplified and based on the Eurocodes; connections, buckling and load combinations; shear without stirrups and punching shear for slabs and pad foundations
 - **Learning:** step-by-step solutions, 26 practice topics with random exercises, progress tracking, PDF worksheets and a glossary
 
 **Beta** means: these areas are new and may contain errors.
@@ -132,7 +137,7 @@ More [screenshots](#so-sieht-es-aus) are in the German section above. The progra
 **Requirements:** Windows 10 (version 1809 or later) or Windows 11, 64-bit. Python is not needed.
 
 1. Open the [latest version](https://github.com/srdd8/pySTATIK/releases/latest).
-2. Download and run the file ending in `-Setup.exe`.
+2. Download and run the file ending in `-Setup.exe`. The setup is available in German and English, and pySTATIK then starts in that language.
 3. If Windows shows a warning: **More info → Run anyway**. The warning appears because the program is not signed.
 
 Prefer not to install anything? Download the ZIP file, extract it completely first and then run `pySTATIK.exe`.
@@ -144,6 +149,8 @@ Only download pySTATIK from this page.
 ### Demo and key
 
 Without a key, pySTATIK runs as a 7-day demo. Some features, such as DXF, are locked, and PDF reports carry a watermark. After that you need a key. You can request one directly in the program or write to pystatik.info@gmail.com.
+
+A key can also be valid for a specific PC or for the domain of a school or company.
 
 ### Internet and privacy
 
