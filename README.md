@@ -1,15 +1,16 @@
 # pySTATIK
 
-**Lernprogramm für Statik unter Windows** · Beta · [English below](#english)
+**Statik lernen, ausprobieren und verstehen.** Ein Lernprogramm für Windows, in 2D und 3D · Beta · [English below](#english)
 
 [**⬇ Neueste Version herunterladen**](https://github.com/srdd8/pySTATIK/releases/latest)
 
 > [!WARNING]
-> pySTATIK ist ein Lernprojekt und keine geprüfte Software. Keine unabhängige Fachperson hat die Rechnungen kontrolliert. Bitte nicht für echte Bauvorhaben verwenden.
+> **Nicht für Ziviltechniker\*innen und echte Bauvorhaben geeignet!**
+> pySTATIK ist ein Lernprojekt und keine geprüfte Software. Keine unabhängige Fachperson hat die Berechnungen und Pläne kontrolliert. Bitte Ergebnisse immer selbst nachrechnen.
 
 ## Was kann das Programm?
 
-**Systeme**
+**Systeme in 2D**
 
 - Balken mit frei wählbaren Lagern, Gelenken und Lasten
 - Fachwerk
@@ -17,63 +18,123 @@
 - Dreigelenkbogen (Parabel)
 - Seiltragwerk (Parabelseil)
 
-**Weitere Bereiche**
+**3D-System (Beta)**
 
-- Bemessung in Stahl, Stahlbeton und Holz, vereinfacht nach den Eurocodes
+- Rahmen, Fachwerke, Decken und Wände mit der Maus modellieren
+- Geschosse mit einem Knopf mehrmals übereinander stellen
+- Stahlbeton mit nötiger Bewehrung, Öffnungen und Fundamenten
+- Nachweise, Rechenwege und PDF-Bericht
+
+**Pläne (Beta)**
+
+- Schalungs- und Bewehrungspläne für Fundamente, Stützen, Balken, Decken, Wände und Stiegen
+- Tragwerksplan mit Grundrissen, Schnitten und Positionsliste aus dem 3D-System, bis A0
+- DXF für AutoCAD und andere CAD-Programme speichern oder als Unterlage laden (nur mit Schlüssel)
+
+**Bemessung und Nachweise**
+
+- Stahl, Stahlbeton und Holz, vereinfacht nach den Eurocodes
 - Verbindungen: Schrauben, Schweißnähte, Kopfplattenstoß, Rahmenecke, Stützenfuß, Fundament
 - Knicken, Biegedrillknicken und Lastkombinationen nach EN 1990
-- Handrechenverfahren, zum Beispiel Mohr und Ritterschnitt
-- Projektmappe, PDF-Bericht, Übungsaufgaben und Vergleichsbeispiele
 
-Die Oberfläche gibt es auf Deutsch und Englisch.
+**Lernen und Üben**
+
+- Rechenwege Schritt für Schritt, zum Beispiel Mohr und Ritterschnitt
+- 26 Themen mit Zufallsaufgaben, Lernfortschritt und Aufgabenblättern als PDF
+- Lexikon: Ein Klick auf ein farbiges Formelzeichen erklärt es
+- Varianten vergleichen, Materialliste, Projektmappe und PDF-Bericht
+
+Die Oberfläche gibt es auf Deutsch und Englisch, hell oder dunkel. **Beta** heißt: Diese Bereiche sind neu und können Fehler enthalten.
 
 ## Installation
 
-Voraussetzung: Windows 10 oder 11 (64 Bit). Python wird nicht benötigt.
+**Voraussetzung:** Windows 10 (ab Version 1809) oder Windows 11, 64 Bit. Python wird nicht benötigt.
 
 1. [Neueste Version](https://github.com/srdd8/pySTATIK/releases/latest) öffnen.
-2. Die Datei mit der Endung `-Setup.exe` herunterladen und starten. Wer nichts installieren möchte, lädt die ZIP-Datei, entpackt sie zuerst ganz und startet dann `pySTATIK.exe`.
+2. Die Datei mit der Endung `-Setup.exe` herunterladen und starten.
+3. Falls Windows warnt: **Weitere Informationen → Trotzdem ausführen**. Die Warnung kommt, weil das Programm nicht signiert ist.
 
-Die Dateien sind nicht signiert. Windows kann deshalb beim Start eine Warnung anzeigen. Lade pySTATIK nur von dieser Seite herunter.
+Lieber ohne Installation? ZIP herunterladen, zuerst ganz entpacken und dann `pySTATIK.exe` starten.
 
-**Updates:** Im Programm unter Einstellungen → Speichern & Hilfe → „Jetzt nach Updates suchen“.
+Lade pySTATIK nur von dieser Seite herunter.
+
+**Update:** Das neue Setup starten, es ersetzt die alte Version. Dein Schlüssel bleibt gültig, und alte Dateien lassen sich weiter öffnen. Was neu ist, steht beim jeweiligen [Release](https://github.com/srdd8/pySTATIK/releases).
 
 ## Demo und Schlüssel
 
-Ohne Schlüssel läuft pySTATIK 7 Tage als Demo. Einige Funktionen sind dabei gesperrt, und PDF-Berichte tragen ein Wasserzeichen. Danach brauchst du einen Schlüssel. Schreib dafür an pystatik.info@gmail.com.
+Ohne Schlüssel läuft pySTATIK 7 Tage als Demo. Einige Funktionen sind dabei gesperrt, zum Beispiel DXF, und PDF-Berichte tragen ein Wasserzeichen. Danach brauchst du einen Schlüssel. Du kannst ihn direkt im Programm anfragen oder an pystatik.info@gmail.com schreiben.
+
+## Internet und Datenschutz
+
+Zum Freischalten brauchst du einmal Internet, danach läuft pySTATIK auch ohne. Ist eine Rechnung fehlerhaft, kann pySTATIK dich warnen und sie abschalten, bis es ein Update gibt. Dafür braucht es ebenfalls Internet.
+
+Was pySTATIK speichert und lädt, steht im Programm unter **Datei → Hilfe**.
 
 ## Fehler gefunden?
 
-Bitte ein [Issue](https://github.com/srdd8/pySTATIK/issues) anlegen, mit:
+Am einfachsten im Programm über **Datei → Hilfe → Fehler melden** oder per E-Mail an pystatik.info@gmail.com. Du kannst auch ein [Issue](https://github.com/srdd8/pySTATIK/issues) anlegen. Hilfreich sind:
 
-- der Version von pySTATIK
-- dem Fehlercode, falls einer angezeigt wird (Taste F12)
-- dem System und den eingegebenen Werten
-- dem angezeigten und dem erwarteten Ergebnis, am besten mit Handrechnung
+- die Version von pySTATIK
+- der Fehlercode, falls einer angezeigt wird
+- das System und die eingegebenen Werte
+- das angezeigte und das erwartete Ergebnis, am besten mit Handrechnung
 
 Issues sind öffentlich. Bitte keine persönlichen Daten hineinschreiben.
 
 ## Quellcode
 
-Der Quellcode ist nicht öffentlich. Dieses Repo dient für Downloads und Fehlermeldungen.
+Der Quellcode ist nicht öffentlich. Dieses Repo dient für Downloads und Fehlermeldungen. Die Textdateien hier gehören zum Programm.
 
 ---
 
 ## English
 
-**A structural analysis learning tool for Windows** · Beta
+**Learn, explore and understand structural analysis.** A learning tool for Windows, in 2D and 3D · Beta
 
 [**⬇ Download the latest version**](https://github.com/srdd8/pySTATIK/releases/latest)
 
 > [!WARNING]
-> pySTATIK is a learning project, not verified software. No independent expert has checked its calculations. Please do not use it for real construction projects.
+> **Not suitable for professional engineers or real construction projects!**
+> pySTATIK is a learning project, not verified software. No independent expert has checked its calculations and drawings. Please always verify the results yourself.
 
-**Features:** beams, trusses, frames, three-hinged arches and cables; simplified steel, concrete and timber design based on the Eurocodes; connections, buckling and load combinations; hand calculation methods, exercises and PDF reports. The interface is available in German and English.
+### Features
 
-**Installation:** Requires Windows 10 or 11 (64-bit). Python is not needed. Download and run the `-Setup.exe` file, or, if you prefer not to install anything, extract the entire ZIP file first and then run `pySTATIK.exe`. The files are not signed, so Windows may show a warning.
+- **2D systems:** beams, trusses, frames, three-hinged arches and cables
+- **3D system (beta):** model frames, trusses, slabs and walls with the mouse, including storeys, reinforced concrete and foundations
+- **Drawings (beta):** formwork and reinforcement drawings, structural drawings up to A0, DXF import and export (key required)
+- **Design checks:** steel, concrete and timber, simplified and based on the Eurocodes; connections, buckling and load combinations
+- **Learning:** step-by-step solutions, 26 practice topics with random exercises, progress tracking, PDF worksheets and a glossary
 
-**Demo and key:** Without a key, pySTATIK runs as a 7-day demo. Some features are locked, and PDF reports carry a watermark. After that you need a key. To get one, write to pystatik.info@gmail.com.
+The interface is available in German and English. **Beta** means: these areas are new and may contain errors.
 
-**Found a bug?** Please open an [issue](https://github.com/srdd8/pySTATIK/issues) with the version, the error code if there is one (press F12), your input values, and the displayed and expected results. Issues are public, so please leave out personal data.
+### Installation
 
-**Source code:** The source code is not public. This repository is for downloads and bug reports.
+**Requirements:** Windows 10 (version 1809 or later) or Windows 11, 64-bit. Python is not needed.
+
+1. Open the [latest version](https://github.com/srdd8/pySTATIK/releases/latest).
+2. Download and run the file ending in `-Setup.exe`.
+3. If Windows shows a warning: **More info → Run anyway**. The warning appears because the program is not signed.
+
+Prefer not to install anything? Download the ZIP file, extract it completely first and then run `pySTATIK.exe`.
+
+Only download pySTATIK from this page.
+
+**Updating:** Run the new setup, it replaces the old version. Your key stays valid, and old files can still be opened.
+
+### Demo and key
+
+Without a key, pySTATIK runs as a 7-day demo. Some features, such as DXF, are locked, and PDF reports carry a watermark. After that you need a key. You can request one directly in the program or write to pystatik.info@gmail.com.
+
+### Internet and privacy
+
+You need internet access once to activate your key. After that, pySTATIK also works offline. If a calculation turns out to be wrong, pySTATIK can warn you and disable it until an update is available. This also requires internet access.
+
+See **File → Help** in the program for what pySTATIK stores and downloads.
+
+### Found a problem?
+
+In the program, go to **File → Help → Report a problem**, or write to pystatik.info@gmail.com. You can also open an [issue](https://github.com/srdd8/pySTATIK/issues). Please include the version, the error code if there is one, your input values, and the displayed and expected results. Issues are public, so please leave out personal data.
+
+### Source code
+
+The source code is not public. This repository is for downloads and problem reports. The text files here belong to the program.
